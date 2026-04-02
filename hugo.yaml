@@ -12,7 +12,7 @@ languages:
     contentDir: content/en
     title: Whisper
     params:
-      description: Documentation website
+      description:
 
 markup:
   highlight:
@@ -73,11 +73,11 @@ menu:
       pre: "<i class='icon icon-home'></i>"
       weight: 1
 
-    - url: /docs
-      name: Documentation
-      identifier: docs
-      pre: "<i class='icon icon-book'></i>"
-      weight: 2
+    # - url: /docs
+    #   name: Documentation
+    #   identifier: docs
+    #   pre: "<i class='icon icon-book'></i>"
+    #   weight: 2
 
     - url: /changelog
       name: Changelog

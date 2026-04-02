@@ -1,3 +1,3 @@
 Source for:
 
-https://gearlever.mijorus.it/
+https://whisper.mijorus.it/
